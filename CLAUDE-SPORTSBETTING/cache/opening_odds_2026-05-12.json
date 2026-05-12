@@ -1,0 +1,7200 @@
+[
+  {
+    "id": "875a5a258588aff680ae69335167dec2",
+    "sport_key": "baseball_mlb",
+    "sport_title": "MLB",
+    "commence_time": "2026-05-12T02:11:00Z",
+    "home_team": "Los Angeles Dodgers",
+    "away_team": "San Francisco Giants",
+    "bookmakers": [
+      {
+        "key": "fanduel",
+        "title": "FanDuel",
+        "last_update": "2026-05-12T04:22:51Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Los Angeles Dodgers",
+                "price": 220
+              },
+              {
+                "name": "San Francisco Giants",
+                "price": -295
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Los Angeles Dodgers",
+                "price": -122,
+                "point": 1.5
+              },
+              {
+                "name": "San Francisco Giants",
+                "price": -108,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -138,
+                "point": 10.5
+              },
+              {
+                "name": "Under",
+                "price": 104,
+                "point": 10.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "mybookieag",
+        "title": "MyBookie.ag",
+        "last_update": "2026-05-12T04:22:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Los Angeles Dodgers",
+                "price": 265
+              },
+              {
+                "name": "San Francisco Giants",
+                "price": -400
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Los Angeles Dodgers",
+                "price": 100,
+                "point": 1.5
+              },
+              {
+                "name": "San Francisco Giants",
+                "price": -143,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -143,
+                "point": 10.5
+              },
+              {
+                "name": "Under",
+                "price": 100,
+                "point": 10.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "draftkings",
+        "title": "DraftKings",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Los Angeles Dodgers",
+                "price": 190
+              },
+              {
+                "name": "San Francisco Giants",
+                "price": -257
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Los Angeles Dodgers",
+                "price": -128,
+                "point": 1.5
+              },
+              {
+                "name": "San Francisco Giants",
+                "price": -101,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -116,
+                "point": 10.5
+              },
+              {
+                "name": "Under",
+                "price": -112,
+                "point": 10.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betmgm",
+        "title": "BetMGM",
+        "last_update": "2026-05-12T04:22:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Los Angeles Dodgers",
+                "price": 210
+              },
+              {
+                "name": "San Francisco Giants",
+                "price": -275
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Los Angeles Dodgers",
+                "price": -118,
+                "point": 1.5
+              },
+              {
+                "name": "San Francisco Giants",
+                "price": -110,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -118,
+                "point": 10.5
+              },
+              {
+                "name": "Under",
+                "price": -110,
+                "point": 10.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betrivers",
+        "title": "BetRivers",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Los Angeles Dodgers",
+                "price": 205
+              },
+              {
+                "name": "San Francisco Giants",
+                "price": -295
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Los Angeles Dodgers",
+                "price": -122,
+                "point": 1.5
+              },
+              {
+                "name": "San Francisco Giants",
+                "price": -113,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -141,
+                "point": 10.5
+              },
+              {
+                "name": "Under",
+                "price": 100,
+                "point": 10.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "bovada",
+        "title": "Bovada",
+        "last_update": "2026-05-12T04:21:57Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Los Angeles Dodgers",
+                "price": 250
+              },
+              {
+                "name": "San Francisco Giants",
+                "price": -350
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Los Angeles Dodgers",
+                "price": -105,
+                "point": 1.5
+              },
+              {
+                "name": "San Francisco Giants",
+                "price": -125,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -115,
+                "point": 11.0
+              },
+              {
+                "name": "Under",
+                "price": -115,
+                "point": 11.0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "9936f843966ef49b29f8f61cd41491f1",
+    "sport_key": "baseball_mlb",
+    "sport_title": "MLB",
+    "commence_time": "2026-05-12T22:11:00Z",
+    "home_team": "Cleveland Guardians",
+    "away_team": "Los Angeles Angels",
+    "bookmakers": [
+      {
+        "key": "fanduel",
+        "title": "FanDuel",
+        "last_update": "2026-05-12T04:22:51Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Cleveland Guardians",
+                "price": -130
+              },
+              {
+                "name": "Los Angeles Angels",
+                "price": 110
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Cleveland Guardians",
+                "price": 150,
+                "point": -1.5
+              },
+              {
+                "name": "Los Angeles Angels",
+                "price": -182,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -105,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "price": -115,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "lowvig",
+        "title": "LowVig.ag",
+        "last_update": "2026-05-12T04:22:37Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:37Z",
+            "outcomes": [
+              {
+                "name": "Cleveland Guardians",
+                "price": -133
+              },
+              {
+                "name": "Los Angeles Angels",
+                "price": 121
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:37Z",
+            "outcomes": [
+              {
+                "name": "Cleveland Guardians",
+                "price": 158,
+                "point": -1.5
+              },
+              {
+                "name": "Los Angeles Angels",
+                "price": -180,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:37Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -113,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "price": -102,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betonlineag",
+        "title": "BetOnline.ag",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Cleveland Guardians",
+                "price": -133
+              },
+              {
+                "name": "Los Angeles Angels",
+                "price": 121
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Cleveland Guardians",
+                "price": 157,
+                "point": -1.5
+              },
+              {
+                "name": "Los Angeles Angels",
+                "price": -180,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -115,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "price": -105,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "mybookieag",
+        "title": "MyBookie.ag",
+        "last_update": "2026-05-12T04:22:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Cleveland Guardians",
+                "price": -133
+              },
+              {
+                "name": "Los Angeles Angels",
+                "price": 113
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Cleveland Guardians",
+                "price": 145,
+                "point": -1.5
+              },
+              {
+                "name": "Los Angeles Angels",
+                "price": -170,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -112,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "price": -109,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betus",
+        "title": "BetUS",
+        "last_update": "2026-05-12T04:22:07Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:07Z",
+            "outcomes": [
+              {
+                "name": "Cleveland Guardians",
+                "price": -133
+              },
+              {
+                "name": "Los Angeles Angels",
+                "price": 121
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:07Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -115,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "price": -105,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betrivers",
+        "title": "BetRivers",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Cleveland Guardians",
+                "price": -143
+              },
+              {
+                "name": "Los Angeles Angels",
+                "price": 115
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Cleveland Guardians",
+                "price": 155,
+                "point": -1.5
+              },
+              {
+                "name": "Los Angeles Angels",
+                "price": -195,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -108,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "price": -115,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "draftkings",
+        "title": "DraftKings",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Cleveland Guardians",
+                "price": -136
+              },
+              {
+                "name": "Los Angeles Angels",
+                "price": 113
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Cleveland Guardians",
+                "price": 149,
+                "point": -1.5
+              },
+              {
+                "name": "Los Angeles Angels",
+                "price": -181,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -112,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "price": -108,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "bovada",
+        "title": "Bovada",
+        "last_update": "2026-05-12T04:21:57Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Cleveland Guardians",
+                "price": -136
+              },
+              {
+                "name": "Los Angeles Angels",
+                "price": 114
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Cleveland Guardians",
+                "price": 155,
+                "point": -1.5
+              },
+              {
+                "name": "Los Angeles Angels",
+                "price": -180,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -110,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "price": -110,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betmgm",
+        "title": "BetMGM",
+        "last_update": "2026-05-12T04:22:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Cleveland Guardians",
+                "price": -140
+              },
+              {
+                "name": "Los Angeles Angels",
+                "price": 115
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Cleveland Guardians",
+                "price": 155,
+                "point": -1.5
+              },
+              {
+                "name": "Los Angeles Angels",
+                "price": -190,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -110,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "price": -110,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6d160243347bd35cdb3abf1b2690fda8",
+    "sport_key": "baseball_mlb",
+    "sport_title": "MLB",
+    "commence_time": "2026-05-12T22:36:00Z",
+    "home_team": "Baltimore Orioles",
+    "away_team": "New York Yankees",
+    "bookmakers": [
+      {
+        "key": "fanduel",
+        "title": "FanDuel",
+        "last_update": "2026-05-12T04:22:51Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Baltimore Orioles",
+                "price": 152
+              },
+              {
+                "name": "New York Yankees",
+                "price": -180
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Baltimore Orioles",
+                "price": -110,
+                "point": 1.5
+              },
+              {
+                "name": "New York Yankees",
+                "price": -110,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -115,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "price": -105,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betrivers",
+        "title": "BetRivers",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Baltimore Orioles",
+                "price": 145
+              },
+              {
+                "name": "New York Yankees",
+                "price": -182
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Baltimore Orioles",
+                "price": -114,
+                "point": 1.5
+              },
+              {
+                "name": "New York Yankees",
+                "price": -109,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -115,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "price": -108,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "bovada",
+        "title": "Bovada",
+        "last_update": "2026-05-12T04:21:57Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Baltimore Orioles",
+                "price": 155
+              },
+              {
+                "name": "New York Yankees",
+                "price": -190
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Baltimore Orioles",
+                "price": -102,
+                "point": 1.5
+              },
+              {
+                "name": "New York Yankees",
+                "price": -118,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -115,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "price": -105,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "draftkings",
+        "title": "DraftKings",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Baltimore Orioles",
+                "price": 137
+              },
+              {
+                "name": "New York Yankees",
+                "price": -166
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -105,
+                "point": 9.0
+              },
+              {
+                "name": "Under",
+                "price": -115,
+                "point": 9.0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6c8098ab353355d002d66e825b4217ab",
+    "sport_key": "baseball_mlb",
+    "sport_title": "MLB",
+    "commence_time": "2026-05-12T22:41:00Z",
+    "home_team": "Cincinnati Reds",
+    "away_team": "Washington Nationals",
+    "bookmakers": [
+      {
+        "key": "fanduel",
+        "title": "FanDuel",
+        "last_update": "2026-05-12T04:22:51Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Cincinnati Reds",
+                "price": -138
+              },
+              {
+                "name": "Washington Nationals",
+                "price": 118
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Cincinnati Reds",
+                "price": 140,
+                "point": -1.5
+              },
+              {
+                "name": "Washington Nationals",
+                "price": -170,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -122,
+                "point": 9.5
+              },
+              {
+                "name": "Under",
+                "price": 100,
+                "point": 9.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "lowvig",
+        "title": "LowVig.ag",
+        "last_update": "2026-05-12T04:22:37Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:37Z",
+            "outcomes": [
+              {
+                "name": "Cincinnati Reds",
+                "price": -141
+              },
+              {
+                "name": "Washington Nationals",
+                "price": 128
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:37Z",
+            "outcomes": [
+              {
+                "name": "Cincinnati Reds",
+                "price": 146,
+                "point": -1.5
+              },
+              {
+                "name": "Washington Nationals",
+                "price": -165,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:37Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -102,
+                "point": 10.0
+              },
+              {
+                "name": "Under",
+                "price": -113,
+                "point": 10.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betonlineag",
+        "title": "BetOnline.ag",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Cincinnati Reds",
+                "price": -141
+              },
+              {
+                "name": "Washington Nationals",
+                "price": 128
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Cincinnati Reds",
+                "price": 145,
+                "point": -1.5
+              },
+              {
+                "name": "Washington Nationals",
+                "price": -165,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -105,
+                "point": 10.0
+              },
+              {
+                "name": "Under",
+                "price": -115,
+                "point": 10.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "mybookieag",
+        "title": "MyBookie.ag",
+        "last_update": "2026-05-12T04:22:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Cincinnati Reds",
+                "price": -145
+              },
+              {
+                "name": "Washington Nationals",
+                "price": 123
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Cincinnati Reds",
+                "price": 135,
+                "point": -1.5
+              },
+              {
+                "name": "Washington Nationals",
+                "price": -155,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -108,
+                "point": 10.0
+              },
+              {
+                "name": "Under",
+                "price": -114,
+                "point": 10.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betus",
+        "title": "BetUS",
+        "last_update": "2026-05-12T04:22:07Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:07Z",
+            "outcomes": [
+              {
+                "name": "Cincinnati Reds",
+                "price": -141
+              },
+              {
+                "name": "Washington Nationals",
+                "price": 127
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:07Z",
+            "outcomes": [
+              {
+                "name": "Cincinnati Reds",
+                "price": 144,
+                "point": -1.5
+              },
+              {
+                "name": "Washington Nationals",
+                "price": -165,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:07Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -105,
+                "point": 10.0
+              },
+              {
+                "name": "Under",
+                "price": -115,
+                "point": 10.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betrivers",
+        "title": "BetRivers",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Cincinnati Reds",
+                "price": -148
+              },
+              {
+                "name": "Washington Nationals",
+                "price": 117
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Cincinnati Reds",
+                "price": 140,
+                "point": -1.5
+              },
+              {
+                "name": "Washington Nationals",
+                "price": -175,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -114,
+                "point": 10.0
+              },
+              {
+                "name": "Under",
+                "price": -109,
+                "point": 10.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "draftkings",
+        "title": "DraftKings",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Cincinnati Reds",
+                "price": -149
+              },
+              {
+                "name": "Washington Nationals",
+                "price": 123
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Cincinnati Reds",
+                "price": 135,
+                "point": -1.5
+              },
+              {
+                "name": "Washington Nationals",
+                "price": -163,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -110,
+                "point": 10.0
+              },
+              {
+                "name": "Under",
+                "price": -110,
+                "point": 10.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "bovada",
+        "title": "Bovada",
+        "last_update": "2026-05-12T04:21:57Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Cincinnati Reds",
+                "price": -147
+              },
+              {
+                "name": "Washington Nationals",
+                "price": 123
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Cincinnati Reds",
+                "price": 140,
+                "point": -1.5
+              },
+              {
+                "name": "Washington Nationals",
+                "price": -165,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -115,
+                "point": 10.0
+              },
+              {
+                "name": "Under",
+                "price": -105,
+                "point": 10.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betmgm",
+        "title": "BetMGM",
+        "last_update": "2026-05-12T04:22:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Cincinnati Reds",
+                "price": -145
+              },
+              {
+                "name": "Washington Nationals",
+                "price": 120
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Cincinnati Reds",
+                "price": 145,
+                "point": -1.5
+              },
+              {
+                "name": "Washington Nationals",
+                "price": -175,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -115,
+                "point": 10.0
+              },
+              {
+                "name": "Under",
+                "price": -105,
+                "point": 10.0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "79fa6c856d2a95ff10cb955ab2d424e2",
+    "sport_key": "baseball_mlb",
+    "sport_title": "MLB",
+    "commence_time": "2026-05-12T22:41:00Z",
+    "home_team": "Pittsburgh Pirates",
+    "away_team": "Colorado Rockies",
+    "bookmakers": [
+      {
+        "key": "fanduel",
+        "title": "FanDuel",
+        "last_update": "2026-05-12T04:22:51Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Colorado Rockies",
+                "price": 260
+              },
+              {
+                "name": "Pittsburgh Pirates",
+                "price": -320
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Colorado Rockies",
+                "price": 114,
+                "point": 1.5
+              },
+              {
+                "name": "Pittsburgh Pirates",
+                "price": -137,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": 100,
+                "point": 8.0
+              },
+              {
+                "name": "Under",
+                "price": -122,
+                "point": 8.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betonlineag",
+        "title": "BetOnline.ag",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Colorado Rockies",
+                "price": 273
+              },
+              {
+                "name": "Pittsburgh Pirates",
+                "price": -310
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Colorado Rockies",
+                "price": 115,
+                "point": 1.5
+              },
+              {
+                "name": "Pittsburgh Pirates",
+                "price": -135,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -115,
+                "point": 7.5
+              },
+              {
+                "name": "Under",
+                "price": -105,
+                "point": 7.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "lowvig",
+        "title": "LowVig.ag",
+        "last_update": "2026-05-12T04:22:37Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:37Z",
+            "outcomes": [
+              {
+                "name": "Colorado Rockies",
+                "price": 273
+              },
+              {
+                "name": "Pittsburgh Pirates",
+                "price": -310
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:37Z",
+            "outcomes": [
+              {
+                "name": "Colorado Rockies",
+                "price": 118,
+                "point": 1.5
+              },
+              {
+                "name": "Pittsburgh Pirates",
+                "price": -133,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:37Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -113,
+                "point": 7.5
+              },
+              {
+                "name": "Under",
+                "price": -102,
+                "point": 7.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "mybookieag",
+        "title": "MyBookie.ag",
+        "last_update": "2026-05-12T04:22:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Colorado Rockies",
+                "price": 268
+              },
+              {
+                "name": "Pittsburgh Pirates",
+                "price": -333
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Colorado Rockies",
+                "price": -120,
+                "point": 2.5
+              },
+              {
+                "name": "Pittsburgh Pirates",
+                "price": 100,
+                "point": -2.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -114,
+                "point": 7.5
+              },
+              {
+                "name": "Under",
+                "price": -106,
+                "point": 7.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betus",
+        "title": "BetUS",
+        "last_update": "2026-05-12T04:22:07Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:07Z",
+            "outcomes": [
+              {
+                "name": "Colorado Rockies",
+                "price": 262
+              },
+              {
+                "name": "Pittsburgh Pirates",
+                "price": -310
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:07Z",
+            "outcomes": [
+              {
+                "name": "Colorado Rockies",
+                "price": 115,
+                "point": 1.5
+              },
+              {
+                "name": "Pittsburgh Pirates",
+                "price": -135,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:07Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -115,
+                "point": 7.5
+              },
+              {
+                "name": "Under",
+                "price": -105,
+                "point": 7.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betrivers",
+        "title": "BetRivers",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Colorado Rockies",
+                "price": 270
+              },
+              {
+                "name": "Pittsburgh Pirates",
+                "price": -360
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Colorado Rockies",
+                "price": 110,
+                "point": 1.5
+              },
+              {
+                "name": "Pittsburgh Pirates",
+                "price": -136,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -114,
+                "point": 7.5
+              },
+              {
+                "name": "Under",
+                "price": -109,
+                "point": 7.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "draftkings",
+        "title": "DraftKings",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Colorado Rockies",
+                "price": 268
+              },
+              {
+                "name": "Pittsburgh Pirates",
+                "price": -341
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Colorado Rockies",
+                "price": 119,
+                "point": 1.5
+              },
+              {
+                "name": "Pittsburgh Pirates",
+                "price": -143,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -115,
+                "point": 7.5
+              },
+              {
+                "name": "Under",
+                "price": -105,
+                "point": 7.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "bovada",
+        "title": "Bovada",
+        "last_update": "2026-05-12T04:21:57Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Colorado Rockies",
+                "price": 265
+              },
+              {
+                "name": "Pittsburgh Pirates",
+                "price": -335
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Colorado Rockies",
+                "price": 115,
+                "point": 1.5
+              },
+              {
+                "name": "Pittsburgh Pirates",
+                "price": -135,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -120,
+                "point": 7.5
+              },
+              {
+                "name": "Under",
+                "price": 100,
+                "point": 7.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betmgm",
+        "title": "BetMGM",
+        "last_update": "2026-05-12T04:22:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Colorado Rockies",
+                "price": 260
+              },
+              {
+                "name": "Pittsburgh Pirates",
+                "price": -325
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Colorado Rockies",
+                "price": 115,
+                "point": 1.5
+              },
+              {
+                "name": "Pittsburgh Pirates",
+                "price": -140,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -120,
+                "point": 7.5
+              },
+              {
+                "name": "Under",
+                "price": 100,
+                "point": 7.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "07b1faa56850a94bfd3921725fe520a2",
+    "sport_key": "baseball_mlb",
+    "sport_title": "MLB",
+    "commence_time": "2026-05-12T22:46:00Z",
+    "home_team": "Boston Red Sox",
+    "away_team": "Philadelphia Phillies",
+    "bookmakers": [
+      {
+        "key": "fanduel",
+        "title": "FanDuel",
+        "last_update": "2026-05-12T04:22:51Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Boston Red Sox",
+                "price": 126
+              },
+              {
+                "name": "Philadelphia Phillies",
+                "price": -148
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Boston Red Sox",
+                "price": -134,
+                "point": 1.5
+              },
+              {
+                "name": "Philadelphia Phillies",
+                "price": 112,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -122,
+                "point": 8.0
+              },
+              {
+                "name": "Under",
+                "price": 100,
+                "point": 8.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "mybookieag",
+        "title": "MyBookie.ag",
+        "last_update": "2026-05-12T04:22:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Boston Red Sox",
+                "price": 124
+              },
+              {
+                "name": "Philadelphia Phillies",
+                "price": -147
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Boston Red Sox",
+                "price": -135,
+                "point": 1.5
+              },
+              {
+                "name": "Philadelphia Phillies",
+                "price": 115,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -119,
+                "point": 8.0
+              },
+              {
+                "name": "Under",
+                "price": -103,
+                "point": 8.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betrivers",
+        "title": "BetRivers",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Boston Red Sox",
+                "price": 120
+              },
+              {
+                "name": "Philadelphia Phillies",
+                "price": -148
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Boston Red Sox",
+                "price": -148,
+                "point": 1.5
+              },
+              {
+                "name": "Philadelphia Phillies",
+                "price": 118,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -114,
+                "point": 8.0
+              },
+              {
+                "name": "Under",
+                "price": -109,
+                "point": 8.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "bovada",
+        "title": "Bovada",
+        "last_update": "2026-05-12T04:21:57Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Boston Red Sox",
+                "price": 120
+              },
+              {
+                "name": "Philadelphia Phillies",
+                "price": -143
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Boston Red Sox",
+                "price": -135,
+                "point": 1.5
+              },
+              {
+                "name": "Philadelphia Phillies",
+                "price": 115,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": 100,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "price": -120,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betmgm",
+        "title": "BetMGM",
+        "last_update": "2026-05-12T04:22:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Boston Red Sox",
+                "price": 120
+              },
+              {
+                "name": "Philadelphia Phillies",
+                "price": -145
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Boston Red Sox",
+                "price": -145,
+                "point": 1.5
+              },
+              {
+                "name": "Philadelphia Phillies",
+                "price": 120,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": 100,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "price": -120,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "draftkings",
+        "title": "DraftKings",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Boston Red Sox",
+                "price": 123
+              },
+              {
+                "name": "Philadelphia Phillies",
+                "price": -149
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Boston Red Sox",
+                "price": -136,
+                "point": 1.5
+              },
+              {
+                "name": "Philadelphia Phillies",
+                "price": 113,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -117,
+                "point": 8.0
+              },
+              {
+                "name": "Under",
+                "price": -103,
+                "point": 8.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betus",
+        "title": "BetUS",
+        "last_update": "2026-05-12T04:22:07Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:07Z",
+            "outcomes": [
+              {
+                "name": "Boston Red Sox",
+                "price": 126
+              },
+              {
+                "name": "Philadelphia Phillies",
+                "price": -140
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:07Z",
+            "outcomes": [
+              {
+                "name": "Boston Red Sox",
+                "price": -135,
+                "point": 1.5
+              },
+              {
+                "name": "Philadelphia Phillies",
+                "price": 115,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:07Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": 100,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "price": -120,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2c44ca94237edf5b7270d7dde706835",
+    "sport_key": "baseball_mlb",
+    "sport_title": "MLB",
+    "commence_time": "2026-05-12T23:08:00Z",
+    "home_team": "Toronto Blue Jays",
+    "away_team": "Tampa Bay Rays",
+    "bookmakers": [
+      {
+        "key": "fanduel",
+        "title": "FanDuel",
+        "last_update": "2026-05-12T04:22:51Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Tampa Bay Rays",
+                "price": -110
+              },
+              {
+                "name": "Toronto Blue Jays",
+                "price": -106
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Tampa Bay Rays",
+                "price": 155,
+                "point": -1.5
+              },
+              {
+                "name": "Toronto Blue Jays",
+                "price": -188,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -106,
+                "point": 8.0
+              },
+              {
+                "name": "Under",
+                "price": -114,
+                "point": 8.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "lowvig",
+        "title": "LowVig.ag",
+        "last_update": "2026-05-12T04:22:37Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:37Z",
+            "outcomes": [
+              {
+                "name": "Tampa Bay Rays",
+                "price": -114
+              },
+              {
+                "name": "Toronto Blue Jays",
+                "price": 104
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:37Z",
+            "outcomes": [
+              {
+                "name": "Tampa Bay Rays",
+                "price": 148,
+                "point": -1.5
+              },
+              {
+                "name": "Toronto Blue Jays",
+                "price": -167,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:37Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -102,
+                "point": 8.0
+              },
+              {
+                "name": "Under",
+                "price": -113,
+                "point": 8.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betonlineag",
+        "title": "BetOnline.ag",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Tampa Bay Rays",
+                "price": -114
+              },
+              {
+                "name": "Toronto Blue Jays",
+                "price": 104
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Tampa Bay Rays",
+                "price": 147,
+                "point": -1.5
+              },
+              {
+                "name": "Toronto Blue Jays",
+                "price": -167,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -105,
+                "point": 8.0
+              },
+              {
+                "name": "Under",
+                "price": -115,
+                "point": 8.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "mybookieag",
+        "title": "MyBookie.ag",
+        "last_update": "2026-05-12T04:22:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Tampa Bay Rays",
+                "price": -119
+              },
+              {
+                "name": "Toronto Blue Jays",
+                "price": 101
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Tampa Bay Rays",
+                "price": 145,
+                "point": -1.5
+              },
+              {
+                "name": "Toronto Blue Jays",
+                "price": -170,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -109,
+                "point": 8.0
+              },
+              {
+                "name": "Under",
+                "price": -112,
+                "point": 8.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betrivers",
+        "title": "BetRivers",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Tampa Bay Rays",
+                "price": -115
+              },
+              {
+                "name": "Toronto Blue Jays",
+                "price": -108
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Tampa Bay Rays",
+                "price": 150,
+                "point": -1.5
+              },
+              {
+                "name": "Toronto Blue Jays",
+                "price": -190,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -107,
+                "point": 8.0
+              },
+              {
+                "name": "Under",
+                "price": -117,
+                "point": 8.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "draftkings",
+        "title": "DraftKings",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Tampa Bay Rays",
+                "price": -120
+              },
+              {
+                "name": "Toronto Blue Jays",
+                "price": 100
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Tampa Bay Rays",
+                "price": 141,
+                "point": -1.5
+              },
+              {
+                "name": "Toronto Blue Jays",
+                "price": -171,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -105,
+                "point": 8.0
+              },
+              {
+                "name": "Under",
+                "price": -115,
+                "point": 8.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "bovada",
+        "title": "Bovada",
+        "last_update": "2026-05-12T04:21:57Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Tampa Bay Rays",
+                "price": -119
+              },
+              {
+                "name": "Toronto Blue Jays",
+                "price": -101
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Tampa Bay Rays",
+                "price": 145,
+                "point": -1.5
+              },
+              {
+                "name": "Toronto Blue Jays",
+                "price": -170,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -105,
+                "point": 8.0
+              },
+              {
+                "name": "Under",
+                "price": -115,
+                "point": 8.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betus",
+        "title": "BetUS",
+        "last_update": "2026-05-12T04:22:07Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:07Z",
+            "outcomes": [
+              {
+                "name": "Tampa Bay Rays",
+                "price": -116
+              },
+              {
+                "name": "Toronto Blue Jays",
+                "price": 106
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:07Z",
+            "outcomes": [
+              {
+                "name": "Tampa Bay Rays",
+                "price": 144,
+                "point": -1.5
+              },
+              {
+                "name": "Toronto Blue Jays",
+                "price": -165,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:07Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -105,
+                "point": 8.0
+              },
+              {
+                "name": "Under",
+                "price": -115,
+                "point": 8.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betmgm",
+        "title": "BetMGM",
+        "last_update": "2026-05-12T04:22:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Tampa Bay Rays",
+                "price": -120
+              },
+              {
+                "name": "Toronto Blue Jays",
+                "price": 100
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Tampa Bay Rays",
+                "price": 145,
+                "point": -1.5
+              },
+              {
+                "name": "Toronto Blue Jays",
+                "price": -175,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -105,
+                "point": 8.0
+              },
+              {
+                "name": "Under",
+                "price": -115,
+                "point": 8.0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fe40950314ca87c69985e8a1a37c8822",
+    "sport_key": "baseball_mlb",
+    "sport_title": "MLB",
+    "commence_time": "2026-05-12T23:11:00Z",
+    "home_team": "New York Mets",
+    "away_team": "Detroit Tigers",
+    "bookmakers": [
+      {
+        "key": "fanduel",
+        "title": "FanDuel",
+        "last_update": "2026-05-12T04:22:51Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Detroit Tigers",
+                "price": 128
+              },
+              {
+                "name": "New York Mets",
+                "price": -152
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Detroit Tigers",
+                "price": -178,
+                "point": 1.5
+              },
+              {
+                "name": "New York Mets",
+                "price": 146,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": 100,
+                "point": 8.0
+              },
+              {
+                "name": "Under",
+                "price": -122,
+                "point": 8.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betonlineag",
+        "title": "BetOnline.ag",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Detroit Tigers",
+                "price": 133
+              },
+              {
+                "name": "New York Mets",
+                "price": -147
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Detroit Tigers",
+                "price": -165,
+                "point": 1.5
+              },
+              {
+                "name": "New York Mets",
+                "price": 145,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -125,
+                "point": 7.5
+              },
+              {
+                "name": "Under",
+                "price": 105,
+                "point": 7.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "lowvig",
+        "title": "LowVig.ag",
+        "last_update": "2026-05-12T04:22:37Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:37Z",
+            "outcomes": [
+              {
+                "name": "Detroit Tigers",
+                "price": 133
+              },
+              {
+                "name": "New York Mets",
+                "price": -147
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:37Z",
+            "outcomes": [
+              {
+                "name": "Detroit Tigers",
+                "price": -165,
+                "point": 1.5
+              },
+              {
+                "name": "New York Mets",
+                "price": 146,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:37Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -123,
+                "point": 7.5
+              },
+              {
+                "name": "Under",
+                "price": 107,
+                "point": 7.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "mybookieag",
+        "title": "MyBookie.ag",
+        "last_update": "2026-05-12T04:22:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Detroit Tigers",
+                "price": 125
+              },
+              {
+                "name": "New York Mets",
+                "price": -147
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Detroit Tigers",
+                "price": -165,
+                "point": 1.5
+              },
+              {
+                "name": "New York Mets",
+                "price": 143,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -108,
+                "point": 8.0
+              },
+              {
+                "name": "Under",
+                "price": -114,
+                "point": 8.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betus",
+        "title": "BetUS",
+        "last_update": "2026-05-12T04:22:07Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:07Z",
+            "outcomes": [
+              {
+                "name": "Detroit Tigers",
+                "price": 132
+              },
+              {
+                "name": "New York Mets",
+                "price": -147
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:07Z",
+            "outcomes": [
+              {
+                "name": "Detroit Tigers",
+                "price": -165,
+                "point": 1.5
+              },
+              {
+                "name": "New York Mets",
+                "price": 144,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:07Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -125,
+                "point": 7.5
+              },
+              {
+                "name": "Under",
+                "price": 105,
+                "point": 7.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betrivers",
+        "title": "BetRivers",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Detroit Tigers",
+                "price": 125
+              },
+              {
+                "name": "New York Mets",
+                "price": -157
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Detroit Tigers",
+                "price": -180,
+                "point": 1.5
+              },
+              {
+                "name": "New York Mets",
+                "price": 143,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -120,
+                "point": 7.5
+              },
+              {
+                "name": "Under",
+                "price": -105,
+                "point": 7.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "draftkings",
+        "title": "DraftKings",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Detroit Tigers",
+                "price": 123
+              },
+              {
+                "name": "New York Mets",
+                "price": -149
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Detroit Tigers",
+                "price": -171,
+                "point": 1.5
+              },
+              {
+                "name": "New York Mets",
+                "price": 141,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": 100,
+                "point": 8.0
+              },
+              {
+                "name": "Under",
+                "price": -120,
+                "point": 8.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "bovada",
+        "title": "Bovada",
+        "last_update": "2026-05-12T04:21:57Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Detroit Tigers",
+                "price": 125
+              },
+              {
+                "name": "New York Mets",
+                "price": -149
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Detroit Tigers",
+                "price": -170,
+                "point": 1.5
+              },
+              {
+                "name": "New York Mets",
+                "price": 145,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": 100,
+                "point": 8.0
+              },
+              {
+                "name": "Under",
+                "price": -120,
+                "point": 8.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betmgm",
+        "title": "BetMGM",
+        "last_update": "2026-05-12T04:22:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Detroit Tigers",
+                "price": 125
+              },
+              {
+                "name": "New York Mets",
+                "price": -150
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Detroit Tigers",
+                "price": -185,
+                "point": 1.5
+              },
+              {
+                "name": "New York Mets",
+                "price": 150,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -120,
+                "point": 7.5
+              },
+              {
+                "name": "Under",
+                "price": 100,
+                "point": 7.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "744c4597586797d5f7e9be094f031f11",
+    "sport_key": "baseball_mlb",
+    "sport_title": "MLB",
+    "commence_time": "2026-05-12T23:16:00Z",
+    "home_team": "Atlanta Braves",
+    "away_team": "Chicago Cubs",
+    "bookmakers": [
+      {
+        "key": "fanduel",
+        "title": "FanDuel",
+        "last_update": "2026-05-12T04:22:51Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Atlanta Braves",
+                "price": -124
+              },
+              {
+                "name": "Chicago Cubs",
+                "price": 106
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Atlanta Braves",
+                "price": 160,
+                "point": -1.5
+              },
+              {
+                "name": "Chicago Cubs",
+                "price": -194,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -112,
+                "point": 9.0
+              },
+              {
+                "name": "Under",
+                "price": -108,
+                "point": 9.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "mybookieag",
+        "title": "MyBookie.ag",
+        "last_update": "2026-05-12T04:22:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Atlanta Braves",
+                "price": -128
+              },
+              {
+                "name": "Chicago Cubs",
+                "price": 109
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Atlanta Braves",
+                "price": 150,
+                "point": -1.5
+              },
+              {
+                "name": "Chicago Cubs",
+                "price": -180,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -112,
+                "point": 9.0
+              },
+              {
+                "name": "Under",
+                "price": -109,
+                "point": 9.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betonlineag",
+        "title": "BetOnline.ag",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Atlanta Braves",
+                "price": -123
+              },
+              {
+                "name": "Chicago Cubs",
+                "price": 112
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Atlanta Braves",
+                "price": 165,
+                "point": -1.5
+              },
+              {
+                "name": "Chicago Cubs",
+                "price": -190,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -110,
+                "point": 9.0
+              },
+              {
+                "name": "Under",
+                "price": -110,
+                "point": 9.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "lowvig",
+        "title": "LowVig.ag",
+        "last_update": "2026-05-12T04:22:37Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:37Z",
+            "outcomes": [
+              {
+                "name": "Atlanta Braves",
+                "price": -123
+              },
+              {
+                "name": "Chicago Cubs",
+                "price": 112
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:37Z",
+            "outcomes": [
+              {
+                "name": "Atlanta Braves",
+                "price": 166,
+                "point": -1.5
+              },
+              {
+                "name": "Chicago Cubs",
+                "price": -190,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:37Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -107,
+                "point": 9.0
+              },
+              {
+                "name": "Under",
+                "price": -107,
+                "point": 9.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betus",
+        "title": "BetUS",
+        "last_update": "2026-05-12T04:22:07Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:07Z",
+            "outcomes": [
+              {
+                "name": "Atlanta Braves",
+                "price": -123
+              },
+              {
+                "name": "Chicago Cubs",
+                "price": 112
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:07Z",
+            "outcomes": [
+              {
+                "name": "Atlanta Braves",
+                "price": 164,
+                "point": -1.5
+              },
+              {
+                "name": "Chicago Cubs",
+                "price": -190,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:07Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": 100,
+                "point": 9.0
+              },
+              {
+                "name": "Under",
+                "price": -120,
+                "point": 9.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betrivers",
+        "title": "BetRivers",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Atlanta Braves",
+                "price": -137
+              },
+              {
+                "name": "Chicago Cubs",
+                "price": 112
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Atlanta Braves",
+                "price": 155,
+                "point": -1.5
+              },
+              {
+                "name": "Chicago Cubs",
+                "price": -195,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -112,
+                "point": 9.0
+              },
+              {
+                "name": "Under",
+                "price": -112,
+                "point": 9.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "draftkings",
+        "title": "DraftKings",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Atlanta Braves",
+                "price": -131
+              },
+              {
+                "name": "Chicago Cubs",
+                "price": 109
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Atlanta Braves",
+                "price": 153,
+                "point": -1.5
+              },
+              {
+                "name": "Chicago Cubs",
+                "price": -186,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -108,
+                "point": 9.0
+              },
+              {
+                "name": "Under",
+                "price": -112,
+                "point": 9.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "bovada",
+        "title": "Bovada",
+        "last_update": "2026-05-12T04:21:57Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Atlanta Braves",
+                "price": -126
+              },
+              {
+                "name": "Chicago Cubs",
+                "price": 106
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Atlanta Braves",
+                "price": 160,
+                "point": -1.5
+              },
+              {
+                "name": "Chicago Cubs",
+                "price": -185,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -110,
+                "point": 9.0
+              },
+              {
+                "name": "Under",
+                "price": -110,
+                "point": 9.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betmgm",
+        "title": "BetMGM",
+        "last_update": "2026-05-12T04:22:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Atlanta Braves",
+                "price": -130
+              },
+              {
+                "name": "Chicago Cubs",
+                "price": 110
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Atlanta Braves",
+                "price": 165,
+                "point": -1.5
+              },
+              {
+                "name": "Chicago Cubs",
+                "price": -200,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -110,
+                "point": 9.0
+              },
+              {
+                "name": "Under",
+                "price": -110,
+                "point": 9.0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c125a2382938301b1e4462c3600de32b",
+    "sport_key": "baseball_mlb",
+    "sport_title": "MLB",
+    "commence_time": "2026-05-12T23:41:00Z",
+    "home_team": "Chicago White Sox",
+    "away_team": "Kansas City Royals",
+    "bookmakers": [
+      {
+        "key": "fanduel",
+        "title": "FanDuel",
+        "last_update": "2026-05-12T04:22:51Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Chicago White Sox",
+                "price": 102
+              },
+              {
+                "name": "Kansas City Royals",
+                "price": -120
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Chicago White Sox",
+                "price": -162,
+                "point": 1.5
+              },
+              {
+                "name": "Kansas City Royals",
+                "price": 134,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -110,
+                "point": 9.0
+              },
+              {
+                "name": "Under",
+                "price": -110,
+                "point": 9.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "lowvig",
+        "title": "LowVig.ag",
+        "last_update": "2026-05-12T04:22:37Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:37Z",
+            "outcomes": [
+              {
+                "name": "Chicago White Sox",
+                "price": 111
+              },
+              {
+                "name": "Kansas City Royals",
+                "price": -122
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:37Z",
+            "outcomes": [
+              {
+                "name": "Chicago White Sox",
+                "price": -153,
+                "point": 1.5
+              },
+              {
+                "name": "Kansas City Royals",
+                "price": 135,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:37Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -113,
+                "point": 9.0
+              },
+              {
+                "name": "Under",
+                "price": -102,
+                "point": 9.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betonlineag",
+        "title": "BetOnline.ag",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Chicago White Sox",
+                "price": 111
+              },
+              {
+                "name": "Kansas City Royals",
+                "price": -122
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Chicago White Sox",
+                "price": -154,
+                "point": 1.5
+              },
+              {
+                "name": "Kansas City Royals",
+                "price": 134,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -115,
+                "point": 9.0
+              },
+              {
+                "name": "Under",
+                "price": -105,
+                "point": 9.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "mybookieag",
+        "title": "MyBookie.ag",
+        "last_update": "2026-05-12T04:22:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Chicago White Sox",
+                "price": 105
+              },
+              {
+                "name": "Kansas City Royals",
+                "price": -123
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Chicago White Sox",
+                "price": -150,
+                "point": 1.5
+              },
+              {
+                "name": "Kansas City Royals",
+                "price": 130,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -114,
+                "point": 9.0
+              },
+              {
+                "name": "Under",
+                "price": -108,
+                "point": 9.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betus",
+        "title": "BetUS",
+        "last_update": "2026-05-12T04:22:07Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:07Z",
+            "outcomes": [
+              {
+                "name": "Chicago White Sox",
+                "price": 111
+              },
+              {
+                "name": "Kansas City Royals",
+                "price": -122
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:07Z",
+            "outcomes": [
+              {
+                "name": "Chicago White Sox",
+                "price": -155,
+                "point": 1.5
+              },
+              {
+                "name": "Kansas City Royals",
+                "price": 135,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:07Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -115,
+                "point": 9.0
+              },
+              {
+                "name": "Under",
+                "price": -105,
+                "point": 9.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betrivers",
+        "title": "BetRivers",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Chicago White Sox",
+                "price": 105
+              },
+              {
+                "name": "Kansas City Royals",
+                "price": -130
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Chicago White Sox",
+                "price": -159,
+                "point": 1.5
+              },
+              {
+                "name": "Kansas City Royals",
+                "price": 128,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -114,
+                "point": 9.0
+              },
+              {
+                "name": "Under",
+                "price": -109,
+                "point": 9.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "bovada",
+        "title": "Bovada",
+        "last_update": "2026-05-12T04:21:57Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Chicago White Sox",
+                "price": 103
+              },
+              {
+                "name": "Kansas City Royals",
+                "price": -123
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Chicago White Sox",
+                "price": -150,
+                "point": 1.5
+              },
+              {
+                "name": "Kansas City Royals",
+                "price": 130,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -120,
+                "point": 9.0
+              },
+              {
+                "name": "Under",
+                "price": 100,
+                "point": 9.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "draftkings",
+        "title": "DraftKings",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Chicago White Sox",
+                "price": 104
+              },
+              {
+                "name": "Kansas City Royals",
+                "price": -126
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Chicago White Sox",
+                "price": -156,
+                "point": 1.5
+              },
+              {
+                "name": "Kansas City Royals",
+                "price": 129,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -115,
+                "point": 9.0
+              },
+              {
+                "name": "Under",
+                "price": -105,
+                "point": 9.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betmgm",
+        "title": "BetMGM",
+        "last_update": "2026-05-12T04:22:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Chicago White Sox",
+                "price": 105
+              },
+              {
+                "name": "Kansas City Royals",
+                "price": -125
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Chicago White Sox",
+                "price": -165,
+                "point": 1.5
+              },
+              {
+                "name": "Kansas City Royals",
+                "price": 135,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -115,
+                "point": 9.0
+              },
+              {
+                "name": "Under",
+                "price": -105,
+                "point": 9.0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ad3552c4909328a0be4de1ec98e97bcf",
+    "sport_key": "baseball_mlb",
+    "sport_title": "MLB",
+    "commence_time": "2026-05-12T23:41:00Z",
+    "home_team": "Minnesota Twins",
+    "away_team": "Miami Marlins",
+    "bookmakers": [
+      {
+        "key": "fanduel",
+        "title": "FanDuel",
+        "last_update": "2026-05-12T04:22:51Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Miami Marlins",
+                "price": -104
+              },
+              {
+                "name": "Minnesota Twins",
+                "price": -112
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Miami Marlins",
+                "price": 162,
+                "point": -1.5
+              },
+              {
+                "name": "Minnesota Twins",
+                "price": -196,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -105,
+                "point": 9.0
+              },
+              {
+                "name": "Under",
+                "price": -115,
+                "point": 9.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betonlineag",
+        "title": "BetOnline.ag",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Miami Marlins",
+                "price": 104
+              },
+              {
+                "name": "Minnesota Twins",
+                "price": -114
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Miami Marlins",
+                "price": -215,
+                "point": 1.5
+              },
+              {
+                "name": "Minnesota Twins",
+                "price": 183,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -126,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "price": 106,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "lowvig",
+        "title": "LowVig.ag",
+        "last_update": "2026-05-12T04:22:37Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:37Z",
+            "outcomes": [
+              {
+                "name": "Miami Marlins",
+                "price": 104
+              },
+              {
+                "name": "Minnesota Twins",
+                "price": -114
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:37Z",
+            "outcomes": [
+              {
+                "name": "Miami Marlins",
+                "price": -213,
+                "point": 1.5
+              },
+              {
+                "name": "Minnesota Twins",
+                "price": 185,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:37Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -124,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "price": 108,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "mybookieag",
+        "title": "MyBookie.ag",
+        "last_update": "2026-05-12T04:22:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Miami Marlins",
+                "price": -104
+              },
+              {
+                "name": "Minnesota Twins",
+                "price": -112
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Miami Marlins",
+                "price": 150,
+                "point": -1.5
+              },
+              {
+                "name": "Minnesota Twins",
+                "price": -180,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -103,
+                "point": 9.0
+              },
+              {
+                "name": "Under",
+                "price": -119,
+                "point": 9.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betus",
+        "title": "BetUS",
+        "last_update": "2026-05-12T04:22:07Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:07Z",
+            "outcomes": [
+              {
+                "name": "Miami Marlins",
+                "price": 104
+              },
+              {
+                "name": "Minnesota Twins",
+                "price": -114
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:07Z",
+            "outcomes": [
+              {
+                "name": "Miami Marlins",
+                "price": -215,
+                "point": 1.5
+              },
+              {
+                "name": "Minnesota Twins",
+                "price": 184,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:07Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -125,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "price": 105,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betrivers",
+        "title": "BetRivers",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Miami Marlins",
+                "price": -103
+              },
+              {
+                "name": "Minnesota Twins",
+                "price": -122
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Miami Marlins",
+                "price": 163,
+                "point": -1.5
+              },
+              {
+                "name": "Minnesota Twins",
+                "price": -205,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -104,
+                "point": 9.0
+              },
+              {
+                "name": "Under",
+                "price": -121,
+                "point": 9.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "draftkings",
+        "title": "DraftKings",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Miami Marlins",
+                "price": -105
+              },
+              {
+                "name": "Minnesota Twins",
+                "price": -115
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Miami Marlins",
+                "price": 147,
+                "point": -1.5
+              },
+              {
+                "name": "Minnesota Twins",
+                "price": -178,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": 100,
+                "point": 9.0
+              },
+              {
+                "name": "Under",
+                "price": -120,
+                "point": 9.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "bovada",
+        "title": "Bovada",
+        "last_update": "2026-05-12T04:21:57Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Miami Marlins",
+                "price": -108
+              },
+              {
+                "name": "Minnesota Twins",
+                "price": -112
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Miami Marlins",
+                "price": -220,
+                "point": 1.5
+              },
+              {
+                "name": "Minnesota Twins",
+                "price": 180,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -105,
+                "point": 9.0
+              },
+              {
+                "name": "Under",
+                "price": -115,
+                "point": 9.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betmgm",
+        "title": "BetMGM",
+        "last_update": "2026-05-12T04:22:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Miami Marlins",
+                "price": -105
+              },
+              {
+                "name": "Minnesota Twins",
+                "price": -115
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": 100,
+                "point": 9.0
+              },
+              {
+                "name": "Under",
+                "price": -120,
+                "point": 9.0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a0a43f882e4a4ab92fa1024e42f33be0",
+    "sport_key": "baseball_mlb",
+    "sport_title": "MLB",
+    "commence_time": "2026-05-12T23:41:00Z",
+    "home_team": "Milwaukee Brewers",
+    "away_team": "San Diego Padres",
+    "bookmakers": [
+      {
+        "key": "fanduel",
+        "title": "FanDuel",
+        "last_update": "2026-05-12T04:22:51Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Milwaukee Brewers",
+                "price": -126
+              },
+              {
+                "name": "San Diego Padres",
+                "price": 108
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Milwaukee Brewers",
+                "price": 158,
+                "point": -1.5
+              },
+              {
+                "name": "San Diego Padres",
+                "price": -192,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -112,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "price": -108,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betonlineag",
+        "title": "BetOnline.ag",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Milwaukee Brewers",
+                "price": -122
+              },
+              {
+                "name": "San Diego Padres",
+                "price": 111
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Milwaukee Brewers",
+                "price": 170,
+                "point": -1.5
+              },
+              {
+                "name": "San Diego Padres",
+                "price": -195,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": 110,
+                "point": 9.0
+              },
+              {
+                "name": "Under",
+                "price": -130,
+                "point": 9.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "lowvig",
+        "title": "LowVig.ag",
+        "last_update": "2026-05-12T04:22:37Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:37Z",
+            "outcomes": [
+              {
+                "name": "Milwaukee Brewers",
+                "price": -122
+              },
+              {
+                "name": "San Diego Padres",
+                "price": 111
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:37Z",
+            "outcomes": [
+              {
+                "name": "Milwaukee Brewers",
+                "price": 171,
+                "point": -1.5
+              },
+              {
+                "name": "San Diego Padres",
+                "price": -195,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:37Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": 112,
+                "point": 9.0
+              },
+              {
+                "name": "Under",
+                "price": -128,
+                "point": 9.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "mybookieag",
+        "title": "MyBookie.ag",
+        "last_update": "2026-05-12T04:22:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Milwaukee Brewers",
+                "price": -128
+              },
+              {
+                "name": "San Diego Padres",
+                "price": 109
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Milwaukee Brewers",
+                "price": 150,
+                "point": -1.5
+              },
+              {
+                "name": "San Diego Padres",
+                "price": -180,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -116,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "price": -105,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betus",
+        "title": "BetUS",
+        "last_update": "2026-05-12T04:22:07Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:07Z",
+            "outcomes": [
+              {
+                "name": "Milwaukee Brewers",
+                "price": -122
+              },
+              {
+                "name": "San Diego Padres",
+                "price": 111
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:07Z",
+            "outcomes": [
+              {
+                "name": "Milwaukee Brewers",
+                "price": 168,
+                "point": -1.5
+              },
+              {
+                "name": "San Diego Padres",
+                "price": -195,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:07Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -115,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "price": -105,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betrivers",
+        "title": "BetRivers",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Milwaukee Brewers",
+                "price": -139
+              },
+              {
+                "name": "San Diego Padres",
+                "price": 112
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Milwaukee Brewers",
+                "price": 160,
+                "point": -1.5
+              },
+              {
+                "name": "San Diego Padres",
+                "price": -200,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -115,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "price": -108,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "draftkings",
+        "title": "DraftKings",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Milwaukee Brewers",
+                "price": -131
+              },
+              {
+                "name": "San Diego Padres",
+                "price": 109
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Milwaukee Brewers",
+                "price": 153,
+                "point": -1.5
+              },
+              {
+                "name": "San Diego Padres",
+                "price": -186,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -115,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "price": -105,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "bovada",
+        "title": "Bovada",
+        "last_update": "2026-05-12T04:21:57Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Milwaukee Brewers",
+                "price": -128
+              },
+              {
+                "name": "San Diego Padres",
+                "price": 107
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Milwaukee Brewers",
+                "price": 165,
+                "point": -1.5
+              },
+              {
+                "name": "San Diego Padres",
+                "price": -195,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -115,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "price": -105,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betmgm",
+        "title": "BetMGM",
+        "last_update": "2026-05-12T04:22:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Milwaukee Brewers",
+                "price": -130
+              },
+              {
+                "name": "San Diego Padres",
+                "price": 110
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Milwaukee Brewers",
+                "price": 165,
+                "point": -1.5
+              },
+              {
+                "name": "San Diego Padres",
+                "price": -200,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -120,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "price": 100,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "34393ecc2b2d109779095b1d4935225b",
+    "sport_key": "baseball_mlb",
+    "sport_title": "MLB",
+    "commence_time": "2026-05-13T00:06:00Z",
+    "home_team": "Texas Rangers",
+    "away_team": "Arizona Diamondbacks",
+    "bookmakers": [
+      {
+        "key": "fanduel",
+        "title": "FanDuel",
+        "last_update": "2026-05-12T04:22:51Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Arizona Diamondbacks",
+                "price": 116
+              },
+              {
+                "name": "Texas Rangers",
+                "price": -134
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Arizona Diamondbacks",
+                "price": -188,
+                "point": 1.5
+              },
+              {
+                "name": "Texas Rangers",
+                "price": 155,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": 100,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "price": -122,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betonlineag",
+        "title": "BetOnline.ag",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Arizona Diamondbacks",
+                "price": 114
+              },
+              {
+                "name": "Texas Rangers",
+                "price": -126
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Arizona Diamondbacks",
+                "price": -184,
+                "point": 1.5
+              },
+              {
+                "name": "Texas Rangers",
+                "price": 161,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -115,
+                "point": 8.0
+              },
+              {
+                "name": "Under",
+                "price": -105,
+                "point": 8.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "lowvig",
+        "title": "LowVig.ag",
+        "last_update": "2026-05-12T04:22:37Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:37Z",
+            "outcomes": [
+              {
+                "name": "Arizona Diamondbacks",
+                "price": 114
+              },
+              {
+                "name": "Texas Rangers",
+                "price": -126
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:37Z",
+            "outcomes": [
+              {
+                "name": "Arizona Diamondbacks",
+                "price": -184,
+                "point": 1.5
+              },
+              {
+                "name": "Texas Rangers",
+                "price": 162,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:37Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -113,
+                "point": 8.0
+              },
+              {
+                "name": "Under",
+                "price": -102,
+                "point": 8.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "mybookieag",
+        "title": "MyBookie.ag",
+        "last_update": "2026-05-12T04:22:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Arizona Diamondbacks",
+                "price": 115
+              },
+              {
+                "name": "Texas Rangers",
+                "price": -135
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Arizona Diamondbacks",
+                "price": -170,
+                "point": 1.5
+              },
+              {
+                "name": "Texas Rangers",
+                "price": 145,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -118,
+                "point": 8.0
+              },
+              {
+                "name": "Under",
+                "price": -104,
+                "point": 8.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betrivers",
+        "title": "BetRivers",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Arizona Diamondbacks",
+                "price": 112
+              },
+              {
+                "name": "Texas Rangers",
+                "price": -141
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Arizona Diamondbacks",
+                "price": -195,
+                "point": 1.5
+              },
+              {
+                "name": "Texas Rangers",
+                "price": 155,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -121,
+                "point": 8.0
+              },
+              {
+                "name": "Under",
+                "price": -104,
+                "point": 8.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "draftkings",
+        "title": "DraftKings",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Arizona Diamondbacks",
+                "price": 113
+              },
+              {
+                "name": "Texas Rangers",
+                "price": -136
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Arizona Diamondbacks",
+                "price": -186,
+                "point": 1.5
+              },
+              {
+                "name": "Texas Rangers",
+                "price": 153,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -115,
+                "point": 8.0
+              },
+              {
+                "name": "Under",
+                "price": -105,
+                "point": 8.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "bovada",
+        "title": "Bovada",
+        "last_update": "2026-05-12T04:21:57Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Arizona Diamondbacks",
+                "price": 112
+              },
+              {
+                "name": "Texas Rangers",
+                "price": -134
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Arizona Diamondbacks",
+                "price": -185,
+                "point": 1.5
+              },
+              {
+                "name": "Texas Rangers",
+                "price": 160,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -110,
+                "point": 8.0
+              },
+              {
+                "name": "Under",
+                "price": -110,
+                "point": 8.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betus",
+        "title": "BetUS",
+        "last_update": "2026-05-12T04:22:07Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:07Z",
+            "outcomes": [
+              {
+                "name": "Arizona Diamondbacks",
+                "price": 115
+              },
+              {
+                "name": "Texas Rangers",
+                "price": -126
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:07Z",
+            "outcomes": [
+              {
+                "name": "Arizona Diamondbacks",
+                "price": -185,
+                "point": 1.5
+              },
+              {
+                "name": "Texas Rangers",
+                "price": 160,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:07Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -115,
+                "point": 8.0
+              },
+              {
+                "name": "Under",
+                "price": -105,
+                "point": 8.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betmgm",
+        "title": "BetMGM",
+        "last_update": "2026-05-12T04:22:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Arizona Diamondbacks",
+                "price": 115
+              },
+              {
+                "name": "Texas Rangers",
+                "price": -140
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Arizona Diamondbacks",
+                "price": -190,
+                "point": 1.5
+              },
+              {
+                "name": "Texas Rangers",
+                "price": 155,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -120,
+                "point": 8.0
+              },
+              {
+                "name": "Under",
+                "price": 100,
+                "point": 8.0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a1fa0d550bd68cf44d71f0657fa93d6a",
+    "sport_key": "baseball_mlb",
+    "sport_title": "MLB",
+    "commence_time": "2026-05-13T00:11:00Z",
+    "home_team": "Houston Astros",
+    "away_team": "Seattle Mariners",
+    "bookmakers": [
+      {
+        "key": "fanduel",
+        "title": "FanDuel",
+        "last_update": "2026-05-12T04:22:51Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Houston Astros",
+                "price": 128
+              },
+              {
+                "name": "Seattle Mariners",
+                "price": -152
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Houston Astros",
+                "price": -134,
+                "point": 1.5
+              },
+              {
+                "name": "Seattle Mariners",
+                "price": 112,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -115,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "price": -105,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "lowvig",
+        "title": "LowVig.ag",
+        "last_update": "2026-05-12T04:22:37Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:37Z",
+            "outcomes": [
+              {
+                "name": "Houston Astros",
+                "price": 131
+              },
+              {
+                "name": "Seattle Mariners",
+                "price": -145
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:37Z",
+            "outcomes": [
+              {
+                "name": "Houston Astros",
+                "price": -128,
+                "point": 1.5
+              },
+              {
+                "name": "Seattle Mariners",
+                "price": 113,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:37Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -118,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "price": 103,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betonlineag",
+        "title": "BetOnline.ag",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Houston Astros",
+                "price": 131
+              },
+              {
+                "name": "Seattle Mariners",
+                "price": -145
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Houston Astros",
+                "price": -130,
+                "point": 1.5
+              },
+              {
+                "name": "Seattle Mariners",
+                "price": 110,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -120,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "price": 100,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "mybookieag",
+        "title": "MyBookie.ag",
+        "last_update": "2026-05-12T04:22:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Houston Astros",
+                "price": 130
+              },
+              {
+                "name": "Seattle Mariners",
+                "price": -154
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Houston Astros",
+                "price": -130,
+                "point": 1.5
+              },
+              {
+                "name": "Seattle Mariners",
+                "price": 110,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -115,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "price": -106,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betrivers",
+        "title": "BetRivers",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Houston Astros",
+                "price": 125
+              },
+              {
+                "name": "Seattle Mariners",
+                "price": -155
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Houston Astros",
+                "price": -132,
+                "point": 1.5
+              },
+              {
+                "name": "Seattle Mariners",
+                "price": 107,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": 100,
+                "point": 9.0
+              },
+              {
+                "name": "Under",
+                "price": -124,
+                "point": 9.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "draftkings",
+        "title": "DraftKings",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Houston Astros",
+                "price": 129
+              },
+              {
+                "name": "Seattle Mariners",
+                "price": -156
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Houston Astros",
+                "price": -131,
+                "point": 1.5
+              },
+              {
+                "name": "Seattle Mariners",
+                "price": 109,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -120,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "price": 100,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "bovada",
+        "title": "Bovada",
+        "last_update": "2026-05-12T04:21:57Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Houston Astros",
+                "price": 127
+              },
+              {
+                "name": "Seattle Mariners",
+                "price": -152
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Houston Astros",
+                "price": -130,
+                "point": 1.5
+              },
+              {
+                "name": "Seattle Mariners",
+                "price": 110,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -120,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "price": 100,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betus",
+        "title": "BetUS",
+        "last_update": "2026-05-12T04:22:07Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:07Z",
+            "outcomes": [
+              {
+                "name": "Houston Astros",
+                "price": 130
+              },
+              {
+                "name": "Seattle Mariners",
+                "price": -145
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:07Z",
+            "outcomes": [
+              {
+                "name": "Houston Astros",
+                "price": -130,
+                "point": 1.5
+              },
+              {
+                "name": "Seattle Mariners",
+                "price": 110,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:07Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -120,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "price": 100,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betmgm",
+        "title": "BetMGM",
+        "last_update": "2026-05-12T04:22:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Houston Astros",
+                "price": 130
+              },
+              {
+                "name": "Seattle Mariners",
+                "price": -155
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Houston Astros",
+                "price": -130,
+                "point": 1.5
+              },
+              {
+                "name": "Seattle Mariners",
+                "price": 110,
+                "point": -1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -120,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "price": 100,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "265d87925f501ac50a2a12c6b5a91354",
+    "sport_key": "baseball_mlb",
+    "sport_title": "MLB",
+    "commence_time": "2026-05-13T01:41:00Z",
+    "home_team": "Athletics",
+    "away_team": "St. Louis Cardinals",
+    "bookmakers": [
+      {
+        "key": "fanduel",
+        "title": "FanDuel",
+        "last_update": "2026-05-12T04:22:51Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Athletics",
+                "price": -148
+              },
+              {
+                "name": "St. Louis Cardinals",
+                "price": 126
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Athletics",
+                "price": 128,
+                "point": -1.5
+              },
+              {
+                "name": "St. Louis Cardinals",
+                "price": -154,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -120,
+                "point": 10.0
+              },
+              {
+                "name": "Under",
+                "price": -102,
+                "point": 10.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "lowvig",
+        "title": "LowVig.ag",
+        "last_update": "2026-05-12T04:22:37Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:37Z",
+            "outcomes": [
+              {
+                "name": "Athletics",
+                "price": -151
+              },
+              {
+                "name": "St. Louis Cardinals",
+                "price": 137
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:37Z",
+            "outcomes": [
+              {
+                "name": "Athletics",
+                "price": 127,
+                "point": -1.5
+              },
+              {
+                "name": "St. Louis Cardinals",
+                "price": -143,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:37Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -107,
+                "point": 10.0
+              },
+              {
+                "name": "Under",
+                "price": -107,
+                "point": 10.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betonlineag",
+        "title": "BetOnline.ag",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Athletics",
+                "price": -151
+              },
+              {
+                "name": "St. Louis Cardinals",
+                "price": 137
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Athletics",
+                "price": 125,
+                "point": -1.5
+              },
+              {
+                "name": "St. Louis Cardinals",
+                "price": -145,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -110,
+                "point": 10.0
+              },
+              {
+                "name": "Under",
+                "price": -110,
+                "point": 10.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "mybookieag",
+        "title": "MyBookie.ag",
+        "last_update": "2026-05-12T04:22:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Athletics",
+                "price": -152
+              },
+              {
+                "name": "St. Louis Cardinals",
+                "price": 129
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Athletics",
+                "price": 125,
+                "point": -1.5
+              },
+              {
+                "name": "St. Louis Cardinals",
+                "price": -145,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -116,
+                "point": 10.0
+              },
+              {
+                "name": "Under",
+                "price": -105,
+                "point": 10.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betus",
+        "title": "BetUS",
+        "last_update": "2026-05-12T04:22:07Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:07Z",
+            "outcomes": [
+              {
+                "name": "Athletics",
+                "price": -151
+              },
+              {
+                "name": "St. Louis Cardinals",
+                "price": 135
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:07Z",
+            "outcomes": [
+              {
+                "name": "Athletics",
+                "price": 125,
+                "point": -1.5
+              },
+              {
+                "name": "St. Louis Cardinals",
+                "price": -145,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:07Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -120,
+                "point": 10.0
+              },
+              {
+                "name": "Under",
+                "price": 100,
+                "point": 10.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betrivers",
+        "title": "BetRivers",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Athletics",
+                "price": -157
+              },
+              {
+                "name": "St. Louis Cardinals",
+                "price": 125
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Athletics",
+                "price": 128,
+                "point": -1.5
+              },
+              {
+                "name": "St. Louis Cardinals",
+                "price": -159,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -115,
+                "point": 10.0
+              },
+              {
+                "name": "Under",
+                "price": -107,
+                "point": 10.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "bovada",
+        "title": "Bovada",
+        "last_update": "2026-05-12T04:21:57Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Athletics",
+                "price": -152
+              },
+              {
+                "name": "St. Louis Cardinals",
+                "price": 127
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Athletics",
+                "price": 130,
+                "point": -1.5
+              },
+              {
+                "name": "St. Louis Cardinals",
+                "price": -150,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -110,
+                "point": 10.0
+              },
+              {
+                "name": "Under",
+                "price": -110,
+                "point": 10.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "draftkings",
+        "title": "DraftKings",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Athletics",
+                "price": -156
+              },
+              {
+                "name": "St. Louis Cardinals",
+                "price": 129
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Athletics",
+                "price": 123,
+                "point": -1.5
+              },
+              {
+                "name": "St. Louis Cardinals",
+                "price": -149,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -115,
+                "point": 10.0
+              },
+              {
+                "name": "Under",
+                "price": -105,
+                "point": 10.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betmgm",
+        "title": "BetMGM",
+        "last_update": "2026-05-12T04:22:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Athletics",
+                "price": -150
+              },
+              {
+                "name": "St. Louis Cardinals",
+                "price": 125
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Athletics",
+                "price": 125,
+                "point": -1.5
+              },
+              {
+                "name": "St. Louis Cardinals",
+                "price": -150,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -115,
+                "point": 10.0
+              },
+              {
+                "name": "Under",
+                "price": -105,
+                "point": 10.0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a0929cf66d445eec19f118010165e95c",
+    "sport_key": "baseball_mlb",
+    "sport_title": "MLB",
+    "commence_time": "2026-05-13T02:11:00Z",
+    "home_team": "Los Angeles Dodgers",
+    "away_team": "San Francisco Giants",
+    "bookmakers": [
+      {
+        "key": "fanduel",
+        "title": "FanDuel",
+        "last_update": "2026-05-12T04:22:51Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Los Angeles Dodgers",
+                "price": -290
+              },
+              {
+                "name": "San Francisco Giants",
+                "price": 235
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Los Angeles Dodgers",
+                "price": -126,
+                "point": -1.5
+              },
+              {
+                "name": "San Francisco Giants",
+                "price": 105,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:51Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -122,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "price": 100,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betonlineag",
+        "title": "BetOnline.ag",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Los Angeles Dodgers",
+                "price": -265
+              },
+              {
+                "name": "San Francisco Giants",
+                "price": 236
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Los Angeles Dodgers",
+                "price": -125,
+                "point": -1.5
+              },
+              {
+                "name": "San Francisco Giants",
+                "price": 105,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -125,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "price": 105,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "lowvig",
+        "title": "LowVig.ag",
+        "last_update": "2026-05-12T04:22:37Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:37Z",
+            "outcomes": [
+              {
+                "name": "Los Angeles Dodgers",
+                "price": -265
+              },
+              {
+                "name": "San Francisco Giants",
+                "price": 236
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:37Z",
+            "outcomes": [
+              {
+                "name": "Los Angeles Dodgers",
+                "price": -122,
+                "point": -1.5
+              },
+              {
+                "name": "San Francisco Giants",
+                "price": 108,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:37Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -123,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "price": 107,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "mybookieag",
+        "title": "MyBookie.ag",
+        "last_update": "2026-05-12T04:22:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Los Angeles Dodgers",
+                "price": -286
+              },
+              {
+                "name": "San Francisco Giants",
+                "price": 236
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Los Angeles Dodgers",
+                "price": -130,
+                "point": -1.5
+              },
+              {
+                "name": "San Francisco Giants",
+                "price": 110,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -118,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "price": -104,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "draftkings",
+        "title": "DraftKings",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Los Angeles Dodgers",
+                "price": -293
+              },
+              {
+                "name": "San Francisco Giants",
+                "price": 234
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Los Angeles Dodgers",
+                "price": -136,
+                "point": -1.5
+              },
+              {
+                "name": "San Francisco Giants",
+                "price": 113,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": 101,
+                "point": 9.0
+              },
+              {
+                "name": "Under",
+                "price": -122,
+                "point": 9.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betrivers",
+        "title": "BetRivers",
+        "last_update": "2026-05-12T04:22:21Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Los Angeles Dodgers",
+                "price": -295
+              },
+              {
+                "name": "San Francisco Giants",
+                "price": 225
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Los Angeles Dodgers",
+                "price": -132,
+                "point": -1.5
+              },
+              {
+                "name": "San Francisco Giants",
+                "price": 106,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:21Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": 100,
+                "point": 9.0
+              },
+              {
+                "name": "Under",
+                "price": -124,
+                "point": 9.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "bovada",
+        "title": "Bovada",
+        "last_update": "2026-05-12T04:21:57Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Los Angeles Dodgers",
+                "price": -290
+              },
+              {
+                "name": "San Francisco Giants",
+                "price": 230
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Los Angeles Dodgers",
+                "price": -130,
+                "point": -1.5
+              },
+              {
+                "name": "San Francisco Giants",
+                "price": 110,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:21:57Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": 100,
+                "point": 9.0
+              },
+              {
+                "name": "Under",
+                "price": -120,
+                "point": 9.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betmgm",
+        "title": "BetMGM",
+        "last_update": "2026-05-12T04:22:20Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Los Angeles Dodgers",
+                "price": -295
+              },
+              {
+                "name": "San Francisco Giants",
+                "price": 230
+              }
+            ]
+          },
+          {
+            "key": "spreads",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Los Angeles Dodgers",
+                "price": -130,
+                "point": -1.5
+              },
+              {
+                "name": "San Francisco Giants",
+                "price": 110,
+                "point": 1.5
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:20Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": 100,
+                "point": 9.0
+              },
+              {
+                "name": "Under",
+                "price": -120,
+                "point": 9.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "betus",
+        "title": "BetUS",
+        "last_update": "2026-05-12T04:22:07Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-12T04:22:07Z",
+            "outcomes": [
+              {
+                "name": "Los Angeles Dodgers",
+                "price": -265
+              },
+              {
+                "name": "San Francisco Giants",
+                "price": 226
+              }
+            ]
+          },
+          {
+            "key": "totals",
+            "last_update": "2026-05-12T04:22:07Z",
+            "outcomes": [
+              {
+                "name": "Over",
+                "price": -125,
+                "point": 8.5
+              },
+              {
+                "name": "Under",
+                "price": 105,
+                "point": 8.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
